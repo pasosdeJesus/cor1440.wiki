@@ -13,7 +13,8 @@ En una aplicación rails, si se usa sprockets `dist` será como `public` y `src`
 
 Se propone transformar las 6 reglas en la rama dk de cor1440, usando sprockets
 
-* bootstrap-5 por yarn remplazando 4.3.1.
+* bootstrap-5 por yarn remplazando 4.3.1.  Requiere paquete @popper/core. Se importa como módulo con webpack. En rama bs5 de sip se hacen modificaciones requeridas por ejemplo para: menú en barra de navegación.  
+* 
 
 
 
